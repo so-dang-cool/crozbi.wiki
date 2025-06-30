@@ -16,12 +16,12 @@ an error while trying to build the `build.zig` executable.
 `build.zig` contents.
 
 To quickly and temporarily change versions of Zig, consider managing versions with
-[rtx](https://github.com/jdxcode/rtx).
+[mise](https://github.com/jdxcode/mise).
 
 For example if a project requires Zig 0.10.1 but you
 
 ```
-rtx use zig@0.10.1
+mise use zig@0.10.1
 crozbi booniepepper/findup
 ```
 
